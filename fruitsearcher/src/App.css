@@ -1,0 +1,116 @@
+/* Container for the whole page */
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main card */
+.card {
+  background-color: #f06262; /* light yellowish-green */
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+  /* Center all content inside */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertical center of content inside card */
+  align-items: center;      /* horizontal center of content inside card */
+  gap: 1rem;
+}
+
+/* Title */
+.card h1 {
+  color: rgb(36, 3, 80);
+  margin: 0;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  align-items: center;      /* center the label and input */
+}
+
+label {
+  font-weight: bold;
+  text-align: center;       /* center label text */
+  width: 100%;
+}
+
+input[type="search"] {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #b14242;
+  border-radius: 6px;
+  outline: none;
+  width: 80%;               /* smaller width so it looks centered */
+}
+
+input[type="search"]:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 3px rgba(52, 152, 219, 0.5);
+}
+
+/* Results container */
+#results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Individual fruit cards */
+.result-card {
+  background-color: #f5ecec;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  width: 90%;
+  box-shadow: 0 2px 5px rgba(26, 20, 20, 0.1);
+  text-align: center;
+}
+
+.fruit-name {
+  color: rgb(7, 7, 7);
+  margin: 0;
+}
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  justify-content: center;
+  width: 100%;
+}
+
+.ok-btn, .cancel-btn {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancel-btn {
+  background-color: #857a78;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #857a78;
+}
